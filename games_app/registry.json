@@ -191,6 +191,29 @@
           "score": null
         }
       }
+    },
+    {
+      "id": "poker",
+      "name": "Poker",
+      "package": "poker_app",
+      "repo": "https://github.com/RaphaelA4U/poker",
+      "tagline": "Texas Hold'em against bots or friends.",
+      "description": "No-Limit Texas Hold'em as a sit-and-go at one table. Bots of three levels fill every seat without a person; online every player only gets their own cards.",
+      "players": "1-6",
+      "cover": [
+        ".--. .--.",
+        "|A♠| |K♥|",
+        "'--' '--'"
+      ],
+      "stats": {
+        "list": "games",
+        "best": "best_pot",
+        "best_label": "biggest pot"
+      },
+      "battle": {
+        "type": "match",
+        "command": "$HOME/.local/bin/poker --profile u{uid} --name {name} --color '{color}'{expect}{autostart} {flag} {code}"
+      }
     }
   ]
 }

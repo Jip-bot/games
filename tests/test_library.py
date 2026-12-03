@@ -17,7 +17,7 @@ def fake_install(home, game_id, version="1.2.3", package=None):
 
 def test_registry_is_complete_and_battle_ready():
     games = library.load_registry()
-    assert [g["id"] for g in games] == ["yahtzee", "solitaire", "sudoku"]
+    assert [g["id"] for g in games] == ["yahtzee", "solitaire", "sudoku", "poker"]
     for g in games:
         for key in ("id", "name", "package", "repo", "tagline", "description", "cover", "stats", "battle"):
             assert key in g, (g["id"], key)
@@ -65,7 +65,7 @@ def test_cli_list_json(fake_home):
     out = subprocess.run([sys.executable, "-m", "games_app", "--list", "--json"],
                          capture_output=True, text=True, env={"HOME": str(fake_home), "PATH": "/usr/bin:/bin"})
     data = json.loads(out.stdout)
-    assert [g["id"] for g in data["games"]] == ["yahtzee", "solitaire", "sudoku"]
+    assert [g["id"] for g in data["games"]] == ["yahtzee", "solitaire", "sudoku", "poker"]
     assert all("battle" in g and "installed" in g for g in data["games"])
 
 

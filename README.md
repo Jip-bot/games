@@ -11,6 +11,7 @@ colors, everything in ASCII, no buttons and no dialogs.
 | [Yahtzee](https://github.com/RaphaelA4U/yahtzee) | Dice against bots or friends, online, with a coach and a review. |
 | [Solitaire](https://github.com/RaphaelA4U/solitaire) | Klondike with only winnable deals, hints, undo and a review. |
 | [Sudoku](https://github.com/RaphaelA4U/sudoku) | Four levels, pencil notes and hints that explain the next step. |
+| [Poker](https://github.com/RaphaelA4U/poker) | Texas Hold'em against bots or friends online; bots fill the empty seats. |
 
 ## Install
 
@@ -71,7 +72,7 @@ installer, the games host of BM Beheer and beheer itself (chat battles: the
 slash commands, the start commands, the race status) all read it. A game
 there says how a chat battle runs:
 
-- `match`: real multiplayer (`--host CODE` / `--join CODE`), like yahtzee.
+- `match`: real multiplayer (`--host CODE` / `--join CODE`), like yahtzee and poker.
   The host writes `saved_online.json` for beheer to read.
 - `race`: everyone plays the same deal or puzzle (`--battle ID`), like
   solitaire and sudoku. The game tags its save and stats with the battle id and
